@@ -15,11 +15,11 @@
     },
     "nixos-unstable-small": {
       "locked": {
-        "lastModified": 1789590615,
-        "narHash": "sha256-Kdzc9cA73knnnxYsWcfV1fL1Ru4sCYSjRvIpZBFKrL8=",
-        "rev": "bc071daf4c377dd821398672fafe269d5c654ce8",
+        "lastModified": 1796754155,
+        "narHash": "sha256-lfanOPV2LwBuYZdsH2qCtBpn8HQ1Uv0n8zHpo6gV9R4=",
+        "rev": "76e5f03029dfcfad3daca73b0818d87b838c54f1",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable-small/nixos-26.11pre1075076.bc071daf4c37/nixexprs.tar.xz"
+        "url": "https://releases.nixos.org/nixos/unstable-small/nixos-27.05pre1138996.76e5f03029df/nixexprs.tar.xz"
       },
       "original": {
         "type": "tarball",
